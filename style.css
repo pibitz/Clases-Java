@@ -1,0 +1,127 @@
+/*Hoja de Estilos Spider Verse*/
+
+/* Reset y configuración básica */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+:root {
+    /*Colores Primarios*/
+    --color-primario: #0e3487;
+    --color-secundario: #a60f0f;
+    --color-acento: #ffd700;
+    --color-gris: #555
+    --color-gris-claro: #ccc;   
+    --color-oscuro: #000000;
+    --color-blanco: #fff;
+
+
+    /*Tipografía*/  
+    --fuente-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --fuente-titulos: 'Arial Black', Gadget, sans-serif;
+    --fuente-tamanno-base: 16px;
+
+
+    /*Espaciados*/
+    --espaciado-pequeno: 0.5rem;
+    --espaciado-medio: 1rem;
+    --espaciado-grande: 2rem;
+
+
+    /*Sombras*/
+    --sombra-suave: 0 2px 4px rgba(0, 0, 0, 0.1);
+    --sombra-fuerte: 0 4px 8px rgba(0, 0, 0, 0.2);
+    --sombra-media: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+
+body {
+    background-color: var(--color-blanco);
+    color: var(--color-oscuro);
+    line-height: 1.2;
+    font-size: var(--fuente-tamanno-base);
+}
+
+/*==================
+Contenedor principal
+===================*/
+
+#contenedor-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: var(--color-blanco);
+    box-shadow: var(--sombra-media);
+}
+
+/*==================
+Header Principal
+===================*/
+
+header {
+    background: linear-gradient(135deg, var(--color-primario) 0%, var(--color-secundario) 100%);
+    color: var(--color-blanco);
+    padding: var(--espaciado-grande) 0;
+}
+
+.logo-container{
+    text-align: center;
+    margin-bottom: var(--espaciado-medio);
+}
+
+.logo-container h1{
+    text-align: center;
+    font-size: 2.5rem;
+    font-family: var(--fuente-titulos);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: 7px 7px 6px rgba(0, 0, 0, 0.3);
+}
+
+.logo-container p{
+    text-align: center;
+    font-size: 1.2rem;
+    font-style: italic;
+    opacity: 0.9
+}
+
+/*==================
+Navegación Principal
+===================*/
+
+nav {
+    background: linear-gradient(135deg, var(--color-primario) 0%, var(--color-secundario) 100%);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: var(--sombra-fuerte);
+}
+
+.menu-principal {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    flex-wrap: wrap;
+    padding: var(--espaciado-pequeno) 0;
+}
+.menu-principal ul {
+    padding: var(--espaciado-pequeno) 0;
+    margin: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.menu-principal li {
+    margin: 0 var(--espaciado-medio);
+}
+
+.menu-principal a {
+    display: inline-block;
+    color: var(--color-blanco);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
